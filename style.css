@@ -1,0 +1,6 @@
+/* This rule targets the paragraph with the class "external-text" */
+.external-text {
+    color: #27ae60;
+    font-style: italic;
+    font-size: 18px;
+}
